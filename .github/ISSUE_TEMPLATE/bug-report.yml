@@ -1,0 +1,36 @@
+name: Bug Report / Báo lỗi
+description: Report a bug, crash, or unexpected behavior in XSnip / Báo lỗi khi dùng XSnip
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for reporting an issue with **XSnip™**. Please do NOT report security vulnerabilities here — use **Security → Advisories → Report a vulnerability** instead.
+  - type: input
+    id: version
+    attributes:
+      label: XSnip Version / Phiên bản
+      placeholder: "v3.1.1"
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: Windows Version & Display Scale / Phiên bản Windows & DPI
+      placeholder: "Windows 11 24H2, 125% scaling"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to Reproduce / Các bước tái hiện lỗi
+      placeholder: "1. Press Win+Shift+S...\n2. ..."
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: Diagnostic Log (Optional) / Log từ XSnip_Diagnose_And_Fix.cmd
+      description: Paste relevant lines from Desktop\XSnip_Diag_Log.txt if available (remove personal usernames/paths if desired).
+      render: text
