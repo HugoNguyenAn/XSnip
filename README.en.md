@@ -1,5 +1,12 @@
 # XSnip `v3.1.1`
 
+[![Release](https://img.shields.io/github/v/release/HugoNguyenAn/XSnip?label=Release&color=0ea5e9&style=flat-square)](https://github.com/HugoNguyenAn/XSnip/releases/latest)
+[![Platform](https://img.shields.io/badge/Platform-Windows%2010%20%2F%2011%20x64-0078D6?style=flat-square&logo=windows&logoColor=white)](https://github.com/HugoNguyenAn/XSnip/releases/latest)
+[![Stack](https://img.shields.io/badge/.NET%2010-C%23%20%7C%20WPF%20%7C%20Win32-512BD4?style=flat-square&logo=dotnet&logoColor=white)](https://github.com/HugoNguyenAn/XSnip)
+[![DPI](https://img.shields.io/badge/DPI-Per--Monitor%20v2-6366f1?style=flat-square)](https://github.com/HugoNguyenAn/XSnip)
+[![Privacy](https://img.shields.io/badge/Privacy-100%25%20Offline-10b981?style=flat-square)](SECURITY.md)
+[![License](https://img.shields.io/badge/License-All%20Rights%20Reserved-64748b?style=flat-square)](LICENSE.txt)
+
 Fast screenshot, scrolling capture (`ScrollCap`), and annotation utility for Windows 10 / 11 x64.
 Runs 100% offline with zero telemetry and ships as a self-contained `.NET 10` package.
 
